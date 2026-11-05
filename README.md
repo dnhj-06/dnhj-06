@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://dnhj-06.github.io"><img src="https://img.shields.io/badge/CV-dnhj--06.github.io-e5243b?style=flat-square&labelColor=131317" alt="CV"></a>
-  <a href="https://www.linkedin.com/in/drilon-nuhija-956803433/"><img src="https://img.shields.io/badge/LinkedIn-Drilon_Nuhija-2a2a31?style=flat-square&logo=linkedin&logoColor=white&labelColor=131317" alt="LinkedIn"></a>
+  <a href="https://www.linkedin.com/in/drilon-nuhija/"><img src="https://img.shields.io/badge/LinkedIn-Drilon_Nuhija-2a2a31?style=flat-square&logo=linkedin&logoColor=white&labelColor=131317" alt="LinkedIn"></a>
   <a href="mailto:drilon.nuhija@git.swiss"><img src="https://img.shields.io/badge/Mail-drilon.nuhija@git.swiss-2a2a31?style=flat-square&labelColor=131317" alt="Mail"></a>
   <img src="https://img.shields.io/badge/Lieu-Genève-2a2a31?style=flat-square&labelColor=131317" alt="Genève">
 </p>
@@ -25,7 +25,7 @@ Avant l'informatique, j'ai passé trois ans dans le commerce (vente, stock, gest
 | **Type** | Stage |
 | **Domaines** | Réseau · Serveurs · Support informatique |
 | **Lieu** | Entre Genève et Lausanne |
-| **Contact** | [drilon.nuhija@git.swiss](mailto:drilon.nuhija@git.swiss) · [LinkedIn](https://www.linkedin.com/in/drilon-nuhija-956803433/) · [mon CV](https://dnhj-06.github.io) |
+| **Contact** | [drilon.nuhija@git.swiss](mailto:drilon.nuhija@git.swiss) · [LinkedIn](https://www.linkedin.com/in/drilon-nuhija/) · [mon CV](https://dnhj-06.github.io) |
 
 ---
 
@@ -33,7 +33,7 @@ Avant l'informatique, j'ai passé trois ans dans le commerce (vente, stock, gest
 
 | Projet | Statut | Technos |
 |---|---|---|
-| **[Infrastructure VMware en équipe](https://github.com/dnhj-06/cluster-vsphere)**<br><sub>3 serveurs physiques montés à 4, utilisables par les élèves de l'école</sub> | ✅ Terminé · en service | `ESXi` `vCenter` `Windows Server` `AD` |
+| **[Infrastructure VMware en équipe](https://github.com/dnhj-06/cluster-vsphere)**<br><sub>3 serveurs physiques montés à 4, fonctionnels et utilisables</sub> | ✅ Terminé · utilisable | `ESXi` `vCenter` `Windows Server` `AD` |
 | **[Projets PPE · IT Essentials](https://github.com/dnhj-06/ppe-projects)**<br><sub>Mise en service, multi-utilisateurs, sauvegarde, dépannage, déploiement</sub> | ✅ 5 projets terminés | `Windows` |
 | **[Projets Réseau · Networking Essentials](https://github.com/dnhj-06/projets-reseau)**<br><sub>Adressage IP, VLAN, NAT et pare-feu, diagnostic de panne, PME multi-sites avec VPN IPsec</sub> | ✅ 5 projets terminés | `Cisco IOS` `GNS3` |
 | **[Projets Virtualisation](https://github.com/dnhj-06/projets-virtualisation)**<br><sub>Infra PME virtualisée, snapshots et reprise, labo isolé, migration P2V, comparatif d'hyperviseurs</sub> | ✅ 5 projets terminés | `VMware` `ESXi` `Ubuntu` |
