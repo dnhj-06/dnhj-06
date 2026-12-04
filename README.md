@@ -37,7 +37,7 @@ Avant l'informatique, j'ai passé trois ans dans le commerce (vente, stock, gest
 | **[Projets PPE · IT Essentials](https://github.com/dnhj-06/ppe-projects)**<br><sub>Mise en service, multi-utilisateurs, sauvegarde, dépannage, déploiement</sub> | ✅ 5 projets terminés | `Windows` |
 | **[Projets Réseau · Networking Essentials](https://github.com/dnhj-06/projets-reseau)**<br><sub>Adressage IP, VLAN, NAT et pare-feu, diagnostic de panne, PME multi-sites avec VPN IPsec</sub> | ✅ 5 projets terminés | `Cisco IOS` `GNS3` |
 | **[Projets Virtualisation](https://github.com/dnhj-06/projets-virtualisation)**<br><sub>Infra PME virtualisée, snapshots et reprise, labo isolé, migration P2V, comparatif d'hyperviseurs</sub> | ✅ 5 projets terminés | `VMware` `ESXi` `Ubuntu` |
-| **[Projets C# · Algorithmique](https://github.com/dnhj-06/projets-csharp)**<br><sub>Bibliothèque en console, tri et recherche, stock sauvegardé en CSV, interface Windows Forms</sub> | ✅ 4 projets terminés | `C#` `.NET` `Windows Forms` |
+| **[Projets C# · Algorithmique](https://github.com/dnhj-06/projets-csharp)**<br><sub>Bibliothèque en console, tri et recherche, stock sauvegardé en CSV, interface Windows Forms, moteur de règles</sub> | ✅ 5 projets terminés | `C#` `.NET` `Windows Forms` |
 | **[Appli d'inventaire](https://github.com/dnhj-06/inventaire-commerce)**<br><sub>Stock magasin + dépôt d'un commerce, en temps réel</sub> | 🔄 En cours | `Firebase` `Vercel` `Gemini` |
 
 <!-- Pour ajouter un projet : copier une ligne du tableau -->
